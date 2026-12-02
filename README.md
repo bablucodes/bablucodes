@@ -12,7 +12,7 @@ B.Tech Computer Engineering · Marwadi University · Rajkot, Gujarat, India
 
 ## About Me
 
-I'm a fifth-semester B.Tech Computer Engineering student at Marwadi University. I learn by building projects, improving my problem-solving skills, and strengthening my software development fundamentals.
+Pre-final-year B.Tech Computer Engineering student at Marwadi University. I learn by building projects, improving my problem-solving skills, and strengthening my software development fundamentals.
 
 I work on web applications using the MERN stack and practice data structures and algorithms in C++. I'm currently developing the skills and project experience needed for software development internships and future SDE roles.
 
