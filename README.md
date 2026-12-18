@@ -1,14 +1,17 @@
-[README.md](https://github.com/user-attachments/files/34769971/README.md)
-<h1 align="center">Bablu Kumar</h1>
+<h1 align="center">👋 Bablu Kumar</h1>
 
-**Computer Engineering Student | Full-Stack Developer | MERN Stack & DSA**
+<h3 align="center">
+  Computer Engineering Student | Full-Stack Developer | MERN Stack & DSA
+</h3>
 
-B.Tech Computer Engineering · Marwadi University · Rajkot, Gujarat, India
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bablu-kumar-966372340/)
-[![GitHub](https://img.shields.io/badge/GitHub-bablucodes-181717?style=flat&logo=github&logoColor=white)](https://github.com/bablucodes)
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/bablu-kumar-developer/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/bablucodes">
+    <img src="https://img.shields.io/badge/GitHub-bablucodes-181717?style=flat&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ## About Me
 
