@@ -1,17 +1,24 @@
-<h1 align="center">👋 Bablu Kumar</h1>
+
+<h1 align="center">💻 Bablu Kumar</h1>
 
 <h3 align="center">
   Computer Engineering Student | Full-Stack Developer | MERN Stack & DSA
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bablu-kumar-developer/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/bablu-kumar-developer/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/bablucodes">
-    <img src="https://img.shields.io/badge/GitHub-bablucodes-181717?style=flat&logo=github" alt="GitHub"/>
+  <a href="mailto:bablukumarguptabkg567@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Gmail-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/bablucodes" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-bablucodes-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
+
+---
+
 
 ## About Me
 
